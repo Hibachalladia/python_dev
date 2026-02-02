@@ -1,0 +1,454 @@
+[2026-02-02 19:44:17] [INFO] [SYSTEM] [INIT] - Système de logging initialisé
+[2026-02-02 19:44:17] [INFO] [SYSTEM] [INIT] - Démarrage IDPS v1.0.0
+[2026-02-02 19:44:17] [INFO] [SYSTEM] [DB] - Base de données initialisée: c:\Users\chall\OneDrive\Desktop\TEK-UP\ssirTEKUP\python\projet\idps.db
+[2026-02-02 19:44:17] [INFO] [SYSTEM] [BLACKLIST] - Aucune blacklist existante
+[2026-02-02 19:44:18] [INFO] [SYSTEM] [PREVENT] - Système de prévention initialisé
+[2026-02-02 19:44:18] [INFO] [SYSTEM] [INIT] - Moteur de détection initialisé
+[2026-02-02 19:44:18] [INFO] [SYSTEM] [ML] - Modèle ML initialisé
+[2026-02-02 19:44:18] [INFO] [SYSTEM] [INIT] - PacketSniffer initialisé (interface: toutes)
+[2026-02-02 19:44:20] [INFO] [SYSTEM] [INIT] - Tous les composants initialisés
+[2026-02-02 19:45:22] [INFO] [SYSTEM] [START] - Démarrage du système IDPS
+[2026-02-02 19:45:22] [INFO] [SYSTEM] [SNIFF] - Capture de paquets démarrée
+[2026-02-02 19:45:22] [INFO] [SYSTEM] [PREVENT] - Auto-unblock démarré
+[2026-02-02 19:45:22] [INFO] [SYSTEM] [START] - Système IDPS démarré
+[2026-02-02 19:46:54] [ERROR] [172.20.10.3] [FIREWALL] - Erreur firewall: 
+[2026-02-02 19:47:05] [ERROR] [172.20.10.3] [FIREWALL] - Erreur firewall: 
+[2026-02-02 19:47:38] [INFO] [SYSTEM] [STOP] - Arrêt du système IDPS
+[2026-02-02 19:47:39] [INFO] [SYSTEM] [SNIFF] - Capture arrêtée (2103 paquets capturés)
+[2026-02-02 19:47:44] [INFO] [SYSTEM] [PREVENT] - Auto-unblock arrêté
+[2026-02-02 19:47:44] [INFO] [SYSTEM] [DB] - Connexion à la base de données fermée
+[2026-02-02 19:47:44] [INFO] [SYSTEM] [STOP] - Système IDPS arrêté
+[2026-02-02 19:48:04] [INFO] [SYSTEM] [EXPORT] - Logs exportés vers C:/Users/chall/OneDrive/Desktop/TEK-UP/ssirTEKUP/python/Nouveau dossier/log.log
+[2026-02-02 20:02:02] [WARNING] [127.0.0.1] [WHITELIST] - IP dans la whitelist, blocage ignoré: Blocage manuel
+[2026-02-02 20:02:06] [INFO] [SYSTEM] [START] - Démarrage du système IDPS
+[2026-02-02 20:02:06] [INFO] [SYSTEM] [SNIFF] - Capture de paquets démarrée
+[2026-02-02 20:02:06] [INFO] [SYSTEM] [PREVENT] - Auto-unblock démarré
+[2026-02-02 20:02:06] [INFO] [SYSTEM] [START] - Système IDPS démarré
+[2026-02-02 20:02:18] [WARNING] [127.0.0.1] [WHITELIST] - IP dans la whitelist, blocage ignoré: Blocage manuel
+[2026-02-02 20:02:32] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:32] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:32] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:32] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:34] [ERROR] [172.0.0.1] [FIREWALL] - Erreur firewall: 
+[2026-02-02 20:02:39] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:39] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:39] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:40] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:42] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:42] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:43] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:49] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:49] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:49] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:49] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:52] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:59] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:02:59] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:00] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:03] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:03] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:03] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:03] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:03] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:03] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:09] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:10] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:10] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:13] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:13] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:13] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:13] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:13] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:14] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:19] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:20] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:20] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:21] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:23] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:23] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:23] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:23] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:24] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:24] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:30] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:30] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:30] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:34] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:34] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:34] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:36] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:38] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:44] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:44] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:44] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:03:56] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:06] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:19] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:20] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:20] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:33] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:33] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:33] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:33] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:39] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:40] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:40] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:40] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:43] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:43] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:43] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:50] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:50] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:50] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:54] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:54] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:54] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:04:54] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:00] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:00] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:01] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:03] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:04] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:04] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:04] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:04] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:04] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:10] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:05:12] [INFO] [SYSTEM] [STOP] - Arrêt du système IDPS
+[2026-02-02 20:06:11] [INFO] [SYSTEM] [INIT] - Système de logging initialisé
+[2026-02-02 20:06:11] [INFO] [SYSTEM] [INIT] - Démarrage IDPS v1.0.0
+[2026-02-02 20:06:11] [INFO] [SYSTEM] [DB] - Base de données initialisée: c:\Users\chall\OneDrive\Desktop\TEK-UP\ssirTEKUP\python\projet\idps.db
+[2026-02-02 20:06:11] [INFO] [SYSTEM] [BLACKLIST] - Aucune blacklist existante
+[2026-02-02 20:06:12] [INFO] [SYSTEM] [PREVENT] - Système de prévention initialisé
+[2026-02-02 20:06:12] [INFO] [SYSTEM] [INIT] - Moteur de détection initialisé
+[2026-02-02 20:06:12] [INFO] [SYSTEM] [ML] - Modèle ML initialisé
+[2026-02-02 20:06:12] [INFO] [SYSTEM] [INIT] - PacketSniffer initialisé (interface: toutes)
+[2026-02-02 20:06:12] [INFO] [SYSTEM] [INIT] - Tous les composants initialisés
+[2026-02-02 20:06:19] [INFO] [SYSTEM] [START] - Démarrage du système IDPS
+[2026-02-02 20:06:19] [INFO] [SYSTEM] [SNIFF] - Capture de paquets démarrée
+[2026-02-02 20:06:19] [INFO] [SYSTEM] [PREVENT] - Auto-unblock démarré
+[2026-02-02 20:06:19] [INFO] [SYSTEM] [START] - Système IDPS démarré
+[2026-02-02 20:07:01] [ERROR] [172.20.10.3] [FIREWALL] - Erreur firewall: 
+[2026-02-02 20:10:34] [ERROR] [172.20.10.3] [FIREWALL] - Erreur firewall: 
+[2026-02-02 20:14:06] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:06] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:06] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:06] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:06] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:06] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:06] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:06] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:06] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:06] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:06] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:06] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:06] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:06] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:07] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:07] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:07] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:07] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:07] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:07] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:07] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:07] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:07] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:07] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:07] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:07] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:07] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:07] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:07] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:07] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:07] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:07] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:08] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:08] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:08] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:08] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:08] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:08] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:08] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:08] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:08] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:08] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:08] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:08] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:08] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:08] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:08] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:08] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:08] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:08] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:09] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:09] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:09] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:09] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:09] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:09] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:09] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:09] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:09] [CRITICAL] [127.0.0.1] [ARP_Spoof] - Attaque détectée: ARP_Spoof | Détails: {"mac": "74:3a:f4:04:94:8a", "current_ip": "127.0.0.1", "cached_ip": "172.20.10.3", "message": "MAC 74:3a:f4:04:94:8a associ\u00e9e \u00e0 plusieurs IP"}
+[2026-02-02 20:14:09] [ERROR] [127.0.0.1] [ERROR] - Erreur lors de la gestion d'une attaque: TypeError - Object of type datetime is not JSON serializable
+[2026-02-02 20:14:42] [ERROR] [192.168.1.10] [FIREWALL] - Erreur firewall: 
+[2026-02-02 20:17:19] [INFO] [SYSTEM] [STOP] - Arrêt du système IDPS
+[2026-02-02 20:17:20] [INFO] [SYSTEM] [SNIFF] - Capture arrêtée (45187 paquets capturés)
+[2026-02-02 20:17:25] [INFO] [SYSTEM] [PREVENT] - Auto-unblock arrêté
+[2026-02-02 20:17:25] [INFO] [SYSTEM] [DB] - Connexion à la base de données fermée
+[2026-02-02 20:17:25] [INFO] [SYSTEM] [STOP] - Système IDPS arrêté
+[2026-02-02 20:18:59] [ERROR] [192.168.1.10] [FIREWALL] - Erreur firewall: 
+[2026-02-02 20:23:09] [INFO] [SYSTEM] [INIT] - Système de logging initialisé
+[2026-02-02 20:23:09] [INFO] [SYSTEM] [INIT] - Démarrage IDPS v1.0.0
+[2026-02-02 20:23:09] [INFO] [SYSTEM] [DB] - Base de données initialisée: C:\Users\chall\OneDrive\Desktop\TEK-UP\ssirTEKUP\python\projet\idps.db
+[2026-02-02 20:23:09] [INFO] [SYSTEM] [BLACKLIST] - Aucune blacklist existante
+[2026-02-02 20:23:09] [INFO] [SYSTEM] [PREVENT] - Système de prévention initialisé
+[2026-02-02 20:23:09] [INFO] [SYSTEM] [INIT] - Moteur de détection initialisé
+[2026-02-02 20:23:09] [INFO] [SYSTEM] [ML] - Modèle ML initialisé
+[2026-02-02 20:23:09] [INFO] [SYSTEM] [INIT] - PacketSniffer initialisé (interface: toutes)
+[2026-02-02 20:23:09] [INFO] [SYSTEM] [INIT] - Tous les composants initialisés
+[2026-02-02 20:23:33] [INFO] [SYSTEM] [START] - Démarrage du système IDPS
+[2026-02-02 20:23:33] [INFO] [SYSTEM] [SNIFF] - Capture de paquets démarrée
+[2026-02-02 20:23:33] [INFO] [SYSTEM] [PREVENT] - Auto-unblock démarré
+[2026-02-02 20:23:33] [INFO] [SYSTEM] [START] - Système IDPS démarré
+[2026-02-02 20:24:04] [ERROR] [192.168.1.10] [FIREWALL] - Erreur firewall: 
+[2026-02-02 20:26:46] [INFO] [SYSTEM] [STOP] - Arrêt du système IDPS
+[2026-02-02 20:26:47] [INFO] [SYSTEM] [SNIFF] - Capture arrêtée (4276 paquets capturés)
+[2026-02-02 20:26:52] [INFO] [SYSTEM] [PREVENT] - Auto-unblock arrêté
+[2026-02-02 20:26:52] [INFO] [SYSTEM] [DB] - Connexion à la base de données fermée
+[2026-02-02 20:26:52] [INFO] [SYSTEM] [STOP] - Système IDPS arrêté
+[2026-02-02 20:26:52] [ERROR] [N/A] [ERROR] - Erreur lors de l'arrêt du système: TclError - invalid command name ".!frame.!notebook.!frame2.!frame.!scrolledtext"
+[2026-02-02 20:26:58] [INFO] [SYSTEM] [INIT] - Système de logging initialisé
+[2026-02-02 20:26:58] [INFO] [SYSTEM] [INIT] - Démarrage IDPS v1.0.0
+[2026-02-02 20:26:58] [INFO] [SYSTEM] [DB] - Base de données initialisée: C:\Users\chall\OneDrive\Desktop\TEK-UP\ssirTEKUP\python\projet\idps.db
+[2026-02-02 20:26:58] [INFO] [SYSTEM] [BLACKLIST] - Aucune blacklist existante
+[2026-02-02 20:26:58] [INFO] [SYSTEM] [PREVENT] - Système de prévention initialisé
+[2026-02-02 20:26:58] [INFO] [SYSTEM] [INIT] - Moteur de détection initialisé
+[2026-02-02 20:26:58] [INFO] [SYSTEM] [ML] - Modèle ML initialisé
+[2026-02-02 20:26:58] [INFO] [SYSTEM] [INIT] - PacketSniffer initialisé (interface: toutes)
+[2026-02-02 20:26:58] [INFO] [SYSTEM] [INIT] - Tous les composants initialisés
+[2026-02-02 20:27:13] [INFO] [SYSTEM] [START] - Démarrage du système IDPS
+[2026-02-02 20:27:13] [INFO] [SYSTEM] [SNIFF] - Capture de paquets démarrée
+[2026-02-02 20:27:13] [INFO] [SYSTEM] [START] - Système IDPS démarré
+[2026-02-02 20:27:37] [WARNING] [192.68.1.10] [Blocage manuel] - IP bloquée (temporaire (3600s)): Blocage manuel
+[2026-02-02 20:29:07] [WARNING] [172.20.10.3] [Blocage manuel] - IP bloquée (permanent): Blocage manuel
+[2026-02-02 20:29:12] [INFO] [SYSTEM] [STOP] - Arrêt du système IDPS
+[2026-02-02 20:29:12] [INFO] [SYSTEM] [SNIFF] - Capture arrêtée (9655 paquets capturés)
+[2026-02-02 20:29:12] [INFO] [SYSTEM] [DB] - Connexion à la base de données fermée
+[2026-02-02 20:29:12] [INFO] [SYSTEM] [STOP] - Système IDPS arrêté
+[2026-02-02 20:29:13] [INFO] [SYSTEM] [START] - Démarrage du système IDPS
+[2026-02-02 20:29:13] [INFO] [SYSTEM] [SNIFF] - Capture de paquets démarrée
+[2026-02-02 20:29:13] [INFO] [SYSTEM] [START] - Système IDPS démarré
+[2026-02-02 20:29:15] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:16] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:16] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:22] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:23] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:26] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:26] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:27] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:33] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:36] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:37] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:43] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:29:47] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:30:46] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:30:46] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:30:46] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:30:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:30:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:30:56] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:30:57] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:03] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:07] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:07] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:07] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:13] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:14] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:16] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:17] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:17] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:18] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:24] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:27] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:28] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:34] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:37] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:38] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:44] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:48] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:53] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:58] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:31:58] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:32:47] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:32:47] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:32:47] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:32:47] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:32:54] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:32:54] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:32:57] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:32:58] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:04] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:04] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:08] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:08] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:08] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:15] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:18] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:18] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:19] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:24] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:26] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:28] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:29] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:29] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:35] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:35] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:37] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:38] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:38] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:38] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:39] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:45] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:45] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:45] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:49] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:49] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:33:59] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:34:07] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:34:07] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:34:48] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:34:48] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:34:48] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:34:56] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:34:56] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:34:58] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:34:58] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:06] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:06] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:08] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:09] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:09] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:09] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:16] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:19] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:19] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:19] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:26] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:29] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:29] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:30] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:36] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:39] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:40] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:40] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:35:46] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:36:00] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:36:00] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:36:46] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:36:49] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:36:50] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:36:56] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:36:56] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:36:59] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:36:59] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:06] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:06] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:09] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:10] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:10] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:10] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:10] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:16] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:17] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:20] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:20] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:20] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:27] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:30] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:30] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:31] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:37] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:40] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:41] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:47] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:51] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:54] [ERROR] [N/A] [ERROR] - Erreur lors de l'insertion d'un paquet: ProgrammingError - Cannot operate on a closed database.
+[2026-02-02 20:37:59] [INFO] [SYSTEM] [STOP] - Arrêt du système IDPS
+[2026-02-02 20:37:59] [INFO] [SYSTEM] [SNIFF] - Capture arrêtée (17035 paquets capturés)
+[2026-02-02 20:37:59] [INFO] [SYSTEM] [DB] - Connexion à la base de données fermée
+[2026-02-02 20:37:59] [INFO] [SYSTEM] [STOP] - Système IDPS arrêté
+[2026-02-02 20:37:59] [ERROR] [N/A] [ERROR] - Erreur lors de l'arrêt du système: TclError - invalid command name ".!frame.!notebook.!frame2.!frame.!scrolledtext"
+[2026-02-02 20:38:35] [INFO] [SYSTEM] [INIT] - Système de logging initialisé
+[2026-02-02 20:38:35] [INFO] [SYSTEM] [INIT] - Démarrage IDPS v1.0.0
+[2026-02-02 20:38:35] [INFO] [SYSTEM] [DB] - Base de données initialisée: c:\Users\chall\OneDrive\Desktop\TEK-UP\ssirTEKUP\python\projet\idps.db
+[2026-02-02 20:38:35] [INFO] [SYSTEM] [BLACKLIST] - Blacklist chargée (2 IP)
+[2026-02-02 20:38:35] [INFO] [SYSTEM] [PREVENT] - Système de prévention initialisé
+[2026-02-02 20:38:35] [INFO] [SYSTEM] [INIT] - Moteur de détection initialisé
+[2026-02-02 20:38:35] [INFO] [SYSTEM] [ML] - Modèle ML initialisé
+[2026-02-02 20:38:35] [INFO] [SYSTEM] [INIT] - PacketSniffer initialisé (interface: toutes)
+[2026-02-02 20:38:36] [INFO] [SYSTEM] [INIT] - Tous les composants initialisés
+[2026-02-02 20:38:40] [INFO] [SYSTEM] [START] - Démarrage du système IDPS
+[2026-02-02 20:38:40] [INFO] [SYSTEM] [SNIFF] - Capture de paquets démarrée
+[2026-02-02 20:38:40] [INFO] [SYSTEM] [START] - Système IDPS démarré
+[2026-02-02 20:39:30] [INFO] [SYSTEM] [STOP] - Arrêt du système IDPS
+[2026-02-02 20:39:31] [INFO] [SYSTEM] [SNIFF] - Capture arrêtée (757 paquets capturés)
+[2026-02-02 20:39:31] [INFO] [SYSTEM] [DB] - Connexion à la base de données fermée
+[2026-02-02 20:39:31] [INFO] [SYSTEM] [STOP] - Système IDPS arrêté
+[2026-02-02 20:40:36] [INFO] [SYSTEM] [INIT] - Système de logging initialisé
+[2026-02-02 20:40:36] [INFO] [SYSTEM] [INIT] - Démarrage IDPS v1.0.0
+[2026-02-02 20:40:36] [INFO] [SYSTEM] [DB] - Base de données initialisée: c:\Users\chall\OneDrive\Desktop\TEK-UP\ssirTEKUP\python\projet\idps.db
+[2026-02-02 20:40:36] [INFO] [SYSTEM] [BLACKLIST] - Blacklist chargée (2 IP)
+[2026-02-02 20:40:36] [INFO] [SYSTEM] [PREVENT] - Système de prévention initialisé
+[2026-02-02 20:40:36] [INFO] [SYSTEM] [INIT] - Moteur de détection initialisé
+[2026-02-02 20:40:36] [INFO] [SYSTEM] [ML] - Modèle ML initialisé
+[2026-02-02 20:40:36] [INFO] [SYSTEM] [INIT] - PacketSniffer initialisé (interface: toutes)
+[2026-02-02 20:40:36] [INFO] [SYSTEM] [INIT] - Tous les composants initialisés
+[2026-02-02 20:40:40] [INFO] [SYSTEM] [START] - Démarrage du système IDPS
+[2026-02-02 20:40:40] [INFO] [SYSTEM] [SNIFF] - Capture de paquets démarrée
+[2026-02-02 20:40:40] [INFO] [SYSTEM] [START] - Système IDPS démarré
+[2026-02-02 20:40:57] [INFO] [SYSTEM] [STOP] - Arrêt du système IDPS
+[2026-02-02 20:40:58] [INFO] [SYSTEM] [SNIFF] - Capture arrêtée (190 paquets capturés)
+[2026-02-02 20:40:58] [INFO] [SYSTEM] [DB] - Connexion à la base de données fermée
+[2026-02-02 20:40:58] [INFO] [SYSTEM] [STOP] - Système IDPS arrêté
+[2026-02-02 20:43:27] [INFO] [SYSTEM] [INIT] - Système de logging initialisé
+[2026-02-02 20:43:27] [INFO] [SYSTEM] [INIT] - Démarrage IDPS v1.0.0
+[2026-02-02 20:43:27] [INFO] [SYSTEM] [DB] - Base de données initialisée: c:\Users\chall\OneDrive\Desktop\TEK-UP\ssirTEKUP\python\projet\idps.db
+[2026-02-02 20:43:27] [INFO] [SYSTEM] [BLACKLIST] - Blacklist chargée (2 IP)
+[2026-02-02 20:43:27] [INFO] [SYSTEM] [PREVENT] - Système de prévention initialisé
+[2026-02-02 20:43:27] [INFO] [SYSTEM] [INIT] - Moteur de détection initialisé
+[2026-02-02 20:43:27] [INFO] [SYSTEM] [ML] - Modèle ML initialisé
+[2026-02-02 20:43:27] [INFO] [SYSTEM] [INIT] - PacketSniffer initialisé (interface: toutes)
+[2026-02-02 20:43:28] [INFO] [SYSTEM] [INIT] - Tous les composants initialisés
+[2026-02-02 20:43:32] [INFO] [SYSTEM] [START] - Démarrage du système IDPS
+[2026-02-02 20:43:32] [INFO] [SYSTEM] [SNIFF] - Capture de paquets démarrée
+[2026-02-02 20:43:32] [INFO] [SYSTEM] [START] - Système IDPS démarré
+[2026-02-02 20:54:00] [INFO] [SYSTEM] [STOP] - Arrêt du système IDPS
+[2026-02-02 20:54:05] [INFO] [SYSTEM] [SNIFF] - Capture arrêtée (11136 paquets capturés)
+[2026-02-02 20:54:05] [INFO] [SYSTEM] [DB] - Connexion à la base de données fermée
+[2026-02-02 20:54:05] [INFO] [SYSTEM] [STOP] - Système IDPS arrêté
+[2026-02-02 20:54:05] [ERROR] [N/A] [ERROR] - Erreur lors de l'arrêt du système: TclError - invalid command name ".!frame.!notebook.!frame2.!frame.!scrolledtext"
+[2026-02-02 20:54:06] [INFO] [SYSTEM] [INIT] - Système de logging initialisé
+[2026-02-02 20:54:06] [INFO] [SYSTEM] [INIT] - Démarrage IDPS v1.0.0
+[2026-02-02 20:54:06] [INFO] [SYSTEM] [DB] - Base de données initialisée: C:\Users\chall\OneDrive\Desktop\TEK-UP\ssirTEKUP\python\projet\idps.db
+[2026-02-02 20:54:06] [INFO] [SYSTEM] [BLACKLIST] - Blacklist chargée (2 IP)
+[2026-02-02 20:54:06] [INFO] [SYSTEM] [PREVENT] - Système de prévention initialisé
+[2026-02-02 20:54:06] [INFO] [SYSTEM] [INIT] - Moteur de détection initialisé
+[2026-02-02 20:54:06] [INFO] [SYSTEM] [ML] - Modèle ML initialisé
+[2026-02-02 20:54:06] [INFO] [SYSTEM] [INIT] - PacketSniffer initialisé (interface: toutes)
+[2026-02-02 20:54:06] [INFO] [SYSTEM] [INIT] - Tous les composants initialisés
+[2026-02-02 20:54:19] [INFO] [SYSTEM] [START] - Démarrage du système IDPS
+[2026-02-02 20:54:19] [INFO] [SYSTEM] [SNIFF] - Capture de paquets démarrée
+[2026-02-02 20:54:19] [INFO] [SYSTEM] [START] - Système IDPS démarré
+[2026-02-02 20:57:51] [INFO] [SYSTEM] [STOP] - Arrêt du système IDPS
+[2026-02-02 20:57:51] [INFO] [SYSTEM] [SNIFF] - Capture arrêtée (2466 paquets capturés)
+[2026-02-02 20:57:51] [INFO] [SYSTEM] [DB] - Connexion à la base de données fermée
+[2026-02-02 20:57:51] [INFO] [SYSTEM] [STOP] - Système IDPS arrêté

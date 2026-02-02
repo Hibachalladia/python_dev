@@ -1,0 +1,14 @@
+{
+  "192.68.1.10": {
+    "reason": "Blocage manuel",
+    "blocked_at": "2026-02-02T20:27:37.002420",
+    "duration": 3600,
+    "permanent": false
+  },
+  "172.20.10.3": {
+    "reason": "Blocage manuel",
+    "blocked_at": "2026-02-02T20:29:07.568418",
+    "duration": null,
+    "permanent": true
+  }
+}
